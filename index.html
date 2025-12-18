@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chai Pe Charcha</title>
+    <link rel="stylesheet" href="./output.css" />
+    <link rel="icon" type="image/png" href="Images/chai_logo1.jpg" />
+  </head>
+  <body>
+    <header>
+      <div
+        class="navbar h-18 p-3 border-2 border-gray-300 flex justify-between items-center bg-cyan-700">
+        <div class="logo flex items-center">
+          <img
+            src="Images/chai_logo1.jpg"
+            alt="Chai Pe Charcha Logo"
+            class="logo-image w-12 h-12 rounded-full"
+          />
+          <span class="logo-text pl-6 text-white font-serif">CHAI PE CHARCHA</span>
+        </div>
+        <nav class="nav-links text-white space-x-6">
+          <a href="#home" class="nav-link p-3 rounded-lg hover:text-cyan-700 hover:bg-white">Home</a>
+          <a href="#about" class="nav-link p-3 rounded-lg hover:text-cyan-700 hover:bg-white">Menu</a>
+          <a href="#services" class="nav-link p-3 rounded-lg hover:text-cyan-700 hover:bg-white">Services</a>
+          <a href="#contact" class="nav-link p-3 rounded-lg hover:text-cyan-700 hover:bg-white">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+<section
+  class="relative min-h-screen bg-cover bg-center flex items-center justify-center text-center"
+  style="background-image: url('Images/bg_tea.png');"
+>
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-black/60"></div>
+
+  <!-- Content -->
+  <div class="relative text-white px-6">
+    <h1 class="text-4xl md:text-6xl font-bold mb-4">
+      Chai Pe Charcha ☕
+    </h1>
+    <p class="text-lg md:text-xl mb-6">
+      Har cup ke saath ek nayi baat
+    </p>
+    <button class="bg-white text-teal-700 px-6 py-3 rounded-full font-semibold hover:bg-gray-200 transition">
+      Explore Menu
+    </button>
+  </div>
+</section>
+
+
+
+<section class="bg-gray-100 py-16 px-6">
+  <h2 class="text-3xl font-bold text-center mb-10">Popular Chai</h2>
+
+  <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+    <div class="bg-white p-6 rounded-xl shadow hover:scale-105 transition">
+      <h3 class="font-semibold text-xl">Masala Chai</h3>
+      <p class="text-gray-500">Kadak aur garma-garam</p>
+    </div>
+
+    <div class="bg-white p-6 rounded-xl shadow hover:scale-105 transition">
+      <h3 class="font-semibold text-xl">Adrak Chai</h3>
+      <p class="text-gray-500">Sehat aur swaad</p>
+    </div>
+
+    <div class="bg-white p-6 rounded-xl shadow hover:scale-105 transition">
+      <h3 class="font-semibold text-xl">Kulhad Chai</h3>
+      <p class="text-gray-500">Mitti ki khushboo</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- Our Menu -->
+<section id="menu" class="py-20 px-6 bg-gray-100">
+
+  <!-- Heading -->
+  <div class="text-center mb-12">
+    <h2 class="text-4xl font-bold text-gray-800">Our Menu ☕</h2>
+    <p class="text-gray-600 mt-2">Desi swaad, asli chai</p>
+  </div>
+
+  <!-- Image Card Menu -->
+<section id="menu" class="py-20 px-6 bg-gray-100">
+
+  <!-- Heading -->
+  <div class="text-center mb-12">
+    <h2 class="text-4xl font-bold text-gray-800">Our Menu ☕</h2>
+    <p class="text-gray-600 mt-2">Har item, ek alag swaad</p>
+  </div>
+
+  <!-- Cards Grid -->
+  <div class="max-w-7xl mx-auto grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+
+    <!-- Card 1 -->
+    <div class="bg-white rounded-2xl shadow overflow-hidden hover:scale-105 transition">
+      <img src="Images/masala-chai.jpg" class="h-40 w-full object-cover" alt="">
+      <div class="p-4">
+        <h3 class="text-lg font-semibold">Masala Chai</h3>
+        <p class="text-gray-500 text-sm">Kadak & garma-garam</p>
+        <p class="mt-2 font-bold text-teal-700">₹20</p>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-white rounded-2xl shadow overflow-hidden hover:scale-105 transition">
+      <img src="Images/kulhad-chai.jpg" class="h-40 w-full object-cover" alt="">
+      <div class="p-4">
+        <h3 class="text-lg font-semibold">Kulhad Chai</h3>
+        <p class="text-gray-500 text-sm">Mitti ki khushboo</p>
+        <p class="mt-2 font-bold text-teal-700">₹30</p>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-white rounded-2xl shadow overflow-hidden hover:scale-105 transition">
+      <img src="Images/adrak-chai.jpg" class="h-40 w-full object-cover" alt="">
+      <div class="p-4">
+        <h3 class="text-lg font-semibold">Adrak Chai</h3>
+        <p class="text-gray-500 text-sm">Fresh adrak taste</p>
+        <p class="mt-2 font-bold text-teal-700">₹25</p>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="bg-white rounded-2xl shadow overflow-hidden hover:scale-105 transition">
+      <img src="Images/elaichi-chai.jpg" class="h-40 w-full object-cover" alt="">
+      <div class="p-4">
+        <h3 class="text-lg font-semibold">Elaichi Chai</h3>
+        <p class="text-gray-500 text-sm">Khushboodar elaichi</p>
+        <p class="mt-2 font-bold text-teal-700">₹25</p>
+      </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="bg-white rounded-2xl shadow overflow-hidden hover:scale-105 transition">
+      <img src="Images/cold-coffee.jpg" class="h-40 w-full object-cover" alt="">
+      <div class="p-4">
+        <h3 class="text-lg font-semibold">Cold Coffee</h3>
+        <p class="text-gray-500 text-sm">Thandi & creamy</p>
+        <p class="mt-2 font-bold text-teal-700">₹50</p>
+      </div>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="bg-white rounded-2xl shadow overflow-hidden hover:scale-105 transition">
+      <img src="Images/samosa.jpg" class="h-40 w-full object-cover" alt="">
+      <div class="p-4">
+        <h3 class="text-lg font-semibold">Samosa</h3>
+        <p class="text-gray-500 text-sm">Crispy & spicy</p>
+        <p class="mt-2 font-bold text-teal-700">₹20</p>
+      </div>
+    </div>
+
+    <!-- Card 7 -->
+    <div class="bg-white rounded-2xl shadow overflow-hidden hover:scale-105 transition">
+      <img src="Images/pakode.jpg" class="h-40 w-full object-cover" alt="">
+      <div class="p-4">
+        <h3 class="text-lg font-semibold">Pakode</h3>
+        <p class="text-gray-500 text-sm">Garam-garam</p>
+        <p class="mt-2 font-bold text-teal-700">₹30</p>
+      </div>
+    </div>
+
+    <!-- Card 8 -->
+    <div class="bg-white rounded-2xl shadow overflow-hidden hover:scale-105 transition">
+      <img src="Images/maska-bun.jpg" class="h-40 w-full object-cover" alt="">
+      <div class="p-4">
+        <h3 class="text-lg font-semibold">Maska Bun</h3>
+        <p class="text-gray-500 text-sm">Soft & buttery</p>
+        <p class="mt-2 font-bold text-teal-700">₹25</p>
+      </div>
+    </div>
+
+    <!-- Card 9 -->
+    <div class="bg-white rounded-2xl shadow overflow-hidden hover:scale-105 transition">
+      <img src="Images/butter-toast.jpg" class="h-40 w-full object-cover" alt="">
+      <div class="p-4">
+        <h3 class="text-lg font-semibold">Butter Toast</h3>
+        <p class="text-gray-500 text-sm">Classic combo</p>
+        <p class="mt-2 font-bold text-teal-700">₹20</p>
+      </div>
+    </div>
+
+    <!-- Card 10 -->
+    <div class="bg-white rounded-2xl shadow overflow-hidden hover:scale-105 transition">
+      <img src="Images/rusk.jpg" class="h-40 w-full object-cover" alt="">
+      <div class="p-4">
+        <h3 class="text-lg font-semibold">Rusk</h3>
+        <p class="text-gray-500 text-sm">Crunchy bite</p>
+        <p class="mt-2 font-bold text-teal-700">₹15</p>
+      </div>
+    </div>
+
+    <!-- Card 11 -->
+    <div class="bg-white rounded-2xl shadow overflow-hidden hover:scale-105 transition">
+      <img src="Images/maggi.jpg" class="h-40 w-full object-cover" alt="">
+      <div class="p-4">
+        <h3 class="text-lg font-semibold">Maggi</h3>
+        <p class="text-gray-500 text-sm">Chatpati & hot</p>
+        <p class="mt-2 font-bold text-teal-700">₹40</p>
+      </div>
+    </div>
+
+    <!-- Card 12 -->
+    <div class="bg-white rounded-2xl shadow overflow-hidden hover:scale-105 transition">
+      <img src="Images/plain-milk.jpg" class="h-40 w-full object-cover" alt="">
+      <div class="p-4">
+        <h3 class="text-lg font-semibold">Plain Milk</h3>
+        <p class="text-gray-500 text-sm">Simple & healthy</p>
+        <p class="mt-2 font-bold text-teal-700">₹20</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+  </div>
+</section>
+
+  </body>
+</html>
